@@ -1,4 +1,4 @@
-# LinkedIn Microservices Backend
+#Event Based Social Platform Backend
 
 A Spring Boot microservices backend for a LinkedIn-style application with authentication, posts, connections, and notifications.
 
